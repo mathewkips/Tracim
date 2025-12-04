@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracim Technologies - Affordable Custom Software & Mobile Apps for Kenyan Businesses</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Tracim Tech</a>
+            <div class="mobile-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Affordable Custom Software & Mobile Apps for Kenyan Businesses</h1>
+            <p>Transform your business with cutting-edge technology solutions tailored to your needs. From mobile apps to enterprise systems, we deliver excellence.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Request Quote</a>
+                <a href="https://wa.me/254700000000" target="_blank" class="btn btn-secondary">📱 WhatsApp Us</a>
+            </div>
+            <div class="hero-image">
+                <img src="assets/tracimlogo.png" alt="Debbuging the Future">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Our Services</h2>
+                <p>Comprehensive technology solutions to power your business growth</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">📱</div>
+                    <h3>Mobile App Development</h3>
+                    <p>Native and cross-platform mobile applications for Android and iOS that deliver exceptional user experiences.</p>
+                    <div class="use-case">
+                        <strong>Example:</strong> E-commerce app with M-Pesa integration, real-time order tracking, and push notifications for a local retail business.
+                    </div>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">💻</div>
+                    <h3>Website Development</h3>
+                    <p>Modern, responsive websites that convert visitors into customers. Built with the latest web technologies.</p>
+                    <div class="use-case">
+                        <strong>Example:</strong> Professional portfolio website with booking system for a photography studio, complete with gallery and client management.
+                    </div>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Custom Systems</h3>
+                    <p>Tailored business solutions including POS, Inventory Management, ERP, HR Systems, School Management, and more.</p>
+                    <div class="use-case">
+                        <strong>Example:</strong> Complete inventory and POS system for a chain of hardware stores with real-time stock updates and sales analytics.
+                    </div>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">🔗</div>
+                    <h3>API Integrations</h3>
+                    <p>Seamless integration with M-Pesa, SMS gateways, payment processors, and third-party services.</p>
+                    <div class="use-case">
+                        <strong>Example:</strong> Automated M-Pesa STK push integration for a subscription service with instant payment verification.
+                    </div>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Beautiful, intuitive interfaces designed with user experience at the forefront using Figma and modern design principles.</p>
+                    <div class="use-case">
+                        <strong>Example:</strong> Complete app redesign for a food delivery service resulting in 40% increase in user engagement.
+                    </div>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">☁️</div>
+                    <h3>Cloud Hosting & DevOps</h3>
+                    <p>Reliable cloud infrastructure setup, deployment automation, and continuous integration/deployment pipelines.</p>
+                    <div class="use-case">
+                        <strong>Example:</strong> AWS cloud migration for a logistics company with automated backups and 99.9% uptime guarantee.
+                    </div>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Maintenance & Support</h3>
+                    <p>Ongoing technical support, bug fixes, feature updates, and system optimization to keep your applications running smoothly.</p>
+                    <div class="use-case">
+                        <strong>Example:</strong> 24/7 support package for an e-learning platform including monthly updates and performance monitoring.
+                    </div>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">🔒</div>
+                    <h3>Security & Compliance</h3>
+                    <p>Robust security implementations, data protection, and compliance with industry standards to keep your business safe.</p>
+                    <div class="use-case">
+                        <strong>Example:</strong> Security audit and implementation for a fintech startup handling sensitive financial data.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" style="background: var(--light);">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Our Portfolio</h2>
+                <p>Successful projects that showcase our expertise and commitment to excellence</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item fade-in">
+                    <div class="portfolio-image">
+                        📸 [Konoint TTI Website Screenshots]
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Konoint TTI Website</h3>
+                        <p><strong>Problem:</strong> Client needed a professional online presence to showcase their technical training programs.</p>
+                        <p><strong>Solution:</strong> Built a modern, responsive website with course management system, student portal, and online registration.</p>
+                        <p><strong>Results:</strong> 150% increase in online inquiries, reduced administrative workload by 60%</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Website</span>
+                            <span class="tag">React</span>
+                            <span class="tag">CMS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in">
+                    <div class="portfolio-image">
+                        ⚽ [Live Football App Screenshots 2]
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Football Analytics Platform</h3>
+                        <p><strong>Problem:</strong> Football fans wanted detailed match statistics and player analytics.</p>
+                        <p><strong>Solution:</strong> Created comprehensive analytics platform with live data visualization, team comparisons, and predictive insights.</p>
+                        <p><strong>Results:</strong> 30,000 active users, featured by Google Play in Kenya</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Mobile App</span>
+                            <span class="tag">Analytics</span>
+                            <span class="tag">API Integration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in">
+                    <div class="portfolio-image">
+                        🎯 [Elite Tipster App Screenshots]
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Elite Tipster App</h3>
+                        <p><strong>Problem:</strong> Sports betting tipsters needed a platform to share predictions and build their community.</p>
+                        <p><strong>Solution:</strong> Built a social betting tips platform with user profiles, subscription system, M-Pesa payments, and performance tracking.</p>
+                        <p><strong>Results:</strong> 10,000+ registered users, $5,000+ monthly revenue for client</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Mobile App</span>
+                            <span class="tag">M-Pesa</span>
+                            <span class="tag">Social Features</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in">
+                    <div class="portfolio-image">
+                        🏪 [POS System Demo]
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Retail POS & Inventory System</h3>
+                        <p><strong>Problem:</strong> Retail chain struggled with inventory management across multiple locations.</p>
+                        <p><strong>Solution:</strong> Developed cloud-based POS system with real-time inventory sync, sales reporting, and supplier management.</p>
+                        <p><strong>Results:</strong> Eliminated stock-outs, 40% reduction in inventory costs, automated reordering</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Web App</span>
+                            <span class="tag">POS</span>
+                            <span class="tag">Cloud</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item fade-in">
+                    <div class="portfolio-image">
+                        🏫 [School Management System]
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>School Management System</h3>
+                        <p><strong>Problem:</strong> Private school needed to digitize operations and improve parent communication.</p>
+                        <p><strong>Solution:</strong> Complete school ERP with student records, fee management, grade reporting, and parent portal with SMS notifications.</p>
+                        <p><strong>Results:</strong> 90% reduction in paperwork, improved parent satisfaction scores</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">ERP</span>
+                            <span class="tag">SMS API</span>
+                            <span class="tag">Portal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>What Our Clients Say</h2>
+                <p>Real feedback from businesses we've helped transform</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-header">
+                        <div class="client-logo">🏢 [Logo]</div>
+                        <div>
+                            <div class="stars" id="stars1">⭐⭐⭐⭐⭐</div>
+                            <div class="client-name">Sarah Mwangi, CEO</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">Tracim Technologies transformed our business with their custom POS system. The team was professional, responsive, and delivered beyond our expectations. Our sales processing time has reduced by 70%!</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-header">
+                        <div class="client-logo">🎓 [Logo]</div>
+                        <div>
+                            <div class="stars" id="stars2">⭐⭐⭐⭐⭐</div>
+                            <div class="client-name">John Kamau, Principal</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">The school management system they built for us is exceptional. Parents love the portal, teachers find it easy to use, and our administration is now paperless. Best investment we've made!</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-header">
+                        <div class="client-logo">⚽ [Logo]</div>
+                        <div>
+                            <div class="stars" id="stars3">⭐⭐⭐⭐⭐</div>
+                            <div class="client-name">David Ochieng, Founder</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">Our football app has been a massive success thanks to Tracim. They understood our vision and created something even better. The M-Pesa integration works flawlessly. Highly recommended!</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-header">
+                        <div class="client-logo">🛍️ [Logo]</div>
+                        <div>
+                            <div class="stars" id="stars4">⭐⭐⭐⭐⭐</div>
+                            <div class="client-name">Grace Njeri, Director</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">Professional, reliable, and innovative. Tracim delivered our e-commerce platform on time and within budget. Our online sales have tripled since launch. Thank you!</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-header">
+                        <div class="client-logo">💼 [Logo]</div>
+                        <div>
+                            <div class="stars" id="stars5">⭐⭐⭐⭐⭐</div>
+                            <div class="client-name">Peter Mutua, Manager</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">Excellent communication, great expertise, and wonderful results. The inventory system has streamlined our operations completely. We couldn't be happier with the service.</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-header">
+                        <div class="client-logo">🏥 [Logo]</div>
+                        <div>
+                            <div class="stars" id="stars6">⭐⭐⭐⭐⭐</div>
+                            <div class="client-name">Dr. Anne Wanjiru</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">Their patient management system has revolutionized how we run our clinic. Appointment scheduling, records management, and billing are now seamless. Outstanding work!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="background: var(--light);">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>About Tracim Technologies</h2>
+                <p>Your trusted partner in digital transformation</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card fade-in">
+                    <h3>🎯</h3>
+                    <h4>Our Mission</h4>
+                    <p>To empower Kenyan businesses with affordable, world-class technology solutions that drive growth and innovation. We believe every business deserves access to cutting-edge software.</p>
+                </div>
+                
+                <div class="about-card fade-in">
+                    <h3>👁️</h3>
+                    <h4>Our Vision</h4>
+                    <p>To be Kenya's leading software development company, known for excellence, innovation, and customer satisfaction. We envision a future where technology is accessible to all businesses.</p>
+                </div>
+                
+                <div class="about-card fade-in">
+                    <h3>📖</h3>
+                    <h4>Our Story</h4>
+                    <p>Founded by passionate developers who saw the need for quality, affordable software in Kenya. We started with a simple goal: make technology accessible. Today, we've helped over 100 businesses transform digitally.</p>
+                </div>
+                
+                <div class="about-card fade-in">
+                    <h3>⚡</h3>
+                    <h4>Our Expertise</h4>
+                    <p>5+ years of experience delivering solutions across industries. Our team combines technical excellence with deep understanding of the Kenyan market and business environment.</p>
+                </div>
+            </div>
+
+            <div class="section-header fade-in" style="margin-top: 60px;">
+                <h2>Our Team</h2>
+                <p>Meet the experts behind your success</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-member fade-in">
+
+                    <div class="team-photo">
+                        <img src="assets/matthew.png" alt="Chief Executive Officer">
+                    </div>
+                    <h4>Mr.Mathew Kipngetich</h4>
+                    <p>Chief Executive Officer</p>
+                </div>
+                
+                <div class="team-member fade-in">
+                    <div class="team-photo">
+                        <img src="assets/mesh.png" alt="Project Manager">
+                    </div>
+                    <h4>Mr.Meshack Langat</h4>
+                    <p>Project manager</p>
+                </div>
+                
+                <div class="team-member fade-in">
+                    <div class="team-photo">
+                        <img src="assets/avin.png" alt="Business Executive">
+                    </div>                  
+                      <h4>Mr.Avin Kiprono Too</h4>
+                    <p>Business Executive</p>
+                </div>
+                
+                <div class="team-member fade-in">
+                    <div class="team-photo">
+                        <img src="assets/milli.png" alt="Business Executive">
+                    </div>                  
+                      <h4>Mrs.Millicent </h4>
+                    <p>Secretary</p>
+                </div>
+                <div class="team-member fade-in">
+                    <div class="team-photo">
+                        <img src="assets/ronn.png" alt="Business Executive">
+                    </div>                  
+                      <h4>Mr.Ronald Kiplangat</h4>
+                    <p>Designer</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 60px; text-align: center;" class="fade-in">
+                <h3>Based in Nairobi, Kenya</h3>
+                <p style="font-size: 1.1rem; margin-top: 10px;">📍 Serving clients across Kenya and East Africa</p>
+                <p style="margin-top: 20px;">✅ Registered Business | 💼 Licensed & Insured | 🏆 Award-Winning Service</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section id="technologies">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Technologies We Use</h2>
+                <p>Cutting-edge tools and frameworks to build your solutions</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-item fade-in"><span>📱</span>Flutter</div>
+                <div class="tech-item fade-in"><span>⚛️</span>React</div>
+                <div class="tech-item fade-in"><span>☕</span>Java</div>
+                <div class="tech-item fade-in"><span>🍃</span>Spring Boot</div>
+                <div class="tech-item fade-in"><span>🔥</span>Firebase</div>
+                <div class="tech-item fade-in"><span>🗄️</span>MySQL</div>
+                <div class="tech-item fade-in"><span>🐘</span>PostgreSQL</div>
+                <div class="tech-item fade-in"><span>💰</span>M-Pesa API</div>
+                <div class="tech-item fade-in"><span>🎨</span>Figma</div>
+                <div class="tech-item fade-in"><span>☁️</span>AWS</div>
+                <div class="tech-item fade-in"><span>🐳</span>Docker</div>
+                <div class="tech-item fade-in"><span>📊</span>MongoDB</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" style="background: var(--light);">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Latest Insights</h2>
+                <p>Expert articles on technology and business growth</p>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card fade-in">
+                    <div class="blog-image">📝</div>
+                    <div class="blog-content">
+                        <div class="blog-date">November 28, 2024</div>
+                        <h3>How Much Does It Cost to Build a Mobile App in Kenya?</h3>
+                        <p>A comprehensive breakdown of mobile app development costs in the Kenyan market, including factors that affect pricing and how to budget effectively.</p>
+                        <a href="javascript:void(0)" class="read-more" onclick="alert('Full article coming soon! Contact us for more information.')">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card fade-in">
+                    <div class="blog-image">💼</div>
+                    <div class="blog-content">
+                        <div class="blog-date">November 25, 2024</div>
+                        <h3>Why Your Business Needs a Website in 2024</h3>
+                        <p>Discover why having a professional website is no longer optional for Kenyan businesses and how it can drive growth and credibility.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card fade-in">
+                    <div class="blog-image">💳</div>
+                    <div class="blog-content">
+                        <div class="blog-date">November 20, 2024</div>
+                        <h3>Complete Guide to M-Pesa Daraja API Integration</h3>
+                        <p>Step-by-step tutorial on integrating M-Pesa payments into your application, with code examples and best practices for Kenyan developers.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card fade-in">
+                    <div class="blog-image">🚀</div>
+                    <div class="blog-content">
+                        <div class="blog-date">November 15, 2024</div>
+                        <h3>Digital Transformation for SMEs: Where to Start</h3>
+                        <p>Practical advice for small and medium enterprises looking to leverage technology for competitive advantage in today's digital economy.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card fade-in">
+                    <div class="blog-image">📱</div>
+                    <div class="blog-content">
+                        <div class="blog-date">November 10, 2024</div>
+                        <h3>Flutter vs React Native: Which is Best for Your App?</h3>
+                        <p>An objective comparison of the two leading cross-platform frameworks to help you make the right choice for your mobile app project.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card fade-in">
+                    <div class="blog-image">🔒</div>
+                    <div class="blog-content">
+                        <div class="blog-date">November 5, 2024</div>
+                        <h3>Essential Security Practices for Business Applications</h3>
+                        <p>Protect your business and customer data with these critical security measures every Kenyan business should implement.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about working with us</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        How long does it take to build an app?
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Development timelines vary based on complexity. A simple mobile app typically takes 6-8 weeks, while complex systems with multiple features can take 3-6 months. We provide detailed timelines during the consultation phase and keep you updated throughout development.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        How do payments work?
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We typically work with a 40-30-30 payment structure: 40% upfront to begin development, 30% at the midpoint milestone, and 30% upon project completion. We accept M-Pesa, bank transfers, and other payment methods. Custom payment plans can be arranged for larger projects.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Do you offer maintenance and support?
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes! We offer comprehensive maintenance packages including bug fixes, security updates, feature additions, and technical support. All projects include 3 months of free support after launch, and we offer affordable monthly maintenance plans thereafter.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Do you build apps for both Android and iOS?
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Absolutely! We specialize in cross-platform development using Flutter, which allows us to build apps that work seamlessly on both Android and iOS from a single codebase. This saves you time and money while ensuring consistent user experience across platforms.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Can you integrate M-Pesa into my application?
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes, we're experts in M-Pesa Daraja API integration. We can implement STK push, payment verification, and automated reconciliation. We handle the entire process including getting your Safaricom API credentials and ensuring secure, compliant payment processing.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        What if I need changes after the project is completed?
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Minor changes and bug fixes within the first 3 months are free. For new features or significant changes, we provide affordable rates for existing clients. We maintain long-term relationships with our clients and are always here to help your business grow.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Do you provide training for our staff?
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes! We provide comprehensive training for your team on how to use and manage the systems we build. This includes user manuals, video tutorials, and hands-on training sessions. We ensure your staff is confident and capable before project handover.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        What makes Tracim different from other developers?
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We combine technical excellence with deep understanding of the Kenyan business environment. We're responsive, transparent with pricing, deliver on time, and provide ongoing support. Our clients become partners, and their success is our success.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="background: var(--light);">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Get In Touch</h2>
+                <p>Let's discuss your project and bring your ideas to life</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <span>📱</span>
+                        <div>
+                            <strong>WhatsApp</strong><br>
+                            +254 700 000 000
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span>📞</span>
+                        <div>
+                            <strong>Phone</strong><br>
+                            +254 700 000 000
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span>✉️</span>
+                        <div>
+                            <strong>Email</strong><br>
+                            info@tracimtech.co.ke
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <div>
+                            <strong>Location</strong><br>
+                            Nairobi, Kenya
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" title="Facebook">f</a>
+                        <a href="https://twitter.com" target="_blank" title="Twitter">𝕏</a>
+                        <a href="https://linkedin.com" target="_blank" title="LinkedIn">in</a>
+                        <a href="https://instagram.com" target="_blank" title="Instagram">📷</a>
+                        <a href="https://wa.me/254700000000" target="_blank" title="WhatsApp">💬</a>
+                    </div>
+                </div>
+
+                <div class="contact-form fade-in">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Interested In *</label>
+                            <input type="text" id="service" name="service" placeholder="e.g., Mobile App Development" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Details *</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Tracim Technologies</h3>
+                <p>Empowering Kenyan businesses with world-class technology solutions. Your success is our mission.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#services">Mobile Apps</a></li>
+                    <li><a href="#services">Web Development</a></li>
+                    <li><a href="#services">Custom Systems</a></li>
+                    <li><a href="#services">M-Pesa Integration</a></li>
+                    <li><a href="#services">UI/UX Design</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="javascript:void(0)" onclick="alert('Privacy Policy page - Under construction')">Privacy Policy</a></li>
+                    <li><a href="javascript:void(0)" onclick="alert('Terms & Conditions page - Under construction')">Terms & Conditions</a></li>
+                    <li><a href="javascript:void(0)" onclick="alert('Refund Policy page - Under construction')">Refund Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Tracim Technologies. All Rights Reserved. | Built with ❤️ in Kenya</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                // Only process valid anchor links (not just "#")
+                if (href && href !== '#' && href.length > 1) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        document.getElementById('navLinks').classList.remove('active');
+                    }
+                }
+            });
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Fade In Animation on Scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        fadeElements.forEach(el => fadeInObserver.observe(el));
+
+        // FAQ Toggle
+        function toggleFAQ(element) {
+            element.classList.toggle('active');
+            const answer = element.nextElementSibling;
+            answer.classList.toggle('active');
+        }
+
+        // Dynamic Star Ratings (simulating live ratings)
+        function animateStars() {
+            for (let i = 1; i <= 6; i++) {
+                const starsElement = document.getElementById(`stars${i}`);
+                if (starsElement) {
+                    const rating = (Math.random() * (5 - 4.5) + 4.5).toFixed(1);
+                    const fullStars = Math.floor(rating);
+                    let starsHTML = '';
+                    for (let j = 0; j < fullStars; j++) {
+                        starsHTML += '⭐';
+                    }
+                    if (rating % 1 >= 0.5) {
+                        starsHTML += '⭐';
+                    }
+                    starsElement.innerHTML = starsHTML;
+                }
+            }
+        }
+
+        // Contact Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                service: document.getElementById('service').value,
+                message: document.getElementById('message').value
+            };
+
+            // Create mailto link
+            const subject = encodeURIComponent(`New Project Inquiry: ${formData.service}`);
+            const body = encodeURIComponent(`
+Name: ${formData.name}
+Email: ${formData.email}
+Phone: ${formData.phone}
+Service: ${formData.service}
+
+Message:
+${formData.message}
+            `);
+
+            window.location.href = `mailto:tracimtech@gmail.com?subject=${subject}&body=${body}`;
+            
+            alert('Thank you for your message! Your email client will open to send the inquiry.');
+            this.reset();
+        });
+
+        // Initialize animations
+        animateStars();
+        setInterval(animateStars, 10000); // Update ratings every 10 seconds
+
+        // Add parallax effect to hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            if (hero) {
+                hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+    </script>
+</body>
+</html>
+
+                <div class="portfolio-item fade-in">
+                    <div class="portfolio-image">
+                        ⚽ [Live Football App Screenshots 1]
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Live Football Streaming App</h3>
+                        <p><strong>Problem:</strong> Sports enthusiasts needed real-time access to live matches and scores.</p>
+                        <p><strong>Solution:</strong> Developed a Flutter mobile app with live streaming, real-time scores, match highlights, and push notifications.</p>
+                        <p><strong>Results:</strong> 50,000+ downloads in first 3 months, 4.8-star rating on Play Store</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Mobile App</span>
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Live Streaming</span>
+                        </div>
